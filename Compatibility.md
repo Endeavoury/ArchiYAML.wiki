@@ -25,7 +25,7 @@ Use `npm ci` with the lockfile. When upgrading Angular, check the TypeScript pee
 
 The package version, file format and ArchiMate language version are separate. See [modeling guidelines](https://github.com/Endeavoury/ArchiYAML/wiki/Modeling-guidelines) and [ArchiMate coverage](https://github.com/Endeavoury/ArchiYAML/wiki/ArchiMate-coverage).
 
-The 2.0.0 [namespace change](https://github.com/Endeavoury/ArchiYAML/wiki/Migration#rename-the-cli-and-resource-namespace) breaks compatibility with YAML resources from releases through v1.1.0.
+The 2.0.0 [namespace change](https://github.com/Endeavoury/ArchiYAML/wiki/Migration#rename-the-cli-and-resource-namespace) breaks compatibility with YAML resources from the original releases through v1.1.0. The [historical rebuilds](https://github.com/Endeavoury/ArchiYAML/wiki/Releases#historical-builds) already use the new namespace.
 
 ## 2.x compatibility contract
 
