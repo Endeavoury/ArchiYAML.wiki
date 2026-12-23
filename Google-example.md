@@ -1,0 +1,98 @@
+# Google products and services
+
+> **Disclaimer** — This independent educational example uses publicly available Google documentation. Lantern Books, its data, workflows, integrations and deployment are fictional. The model does not describe Google’s internal architecture or imply endorsement.
+
+Two days before an author reading, a leak closes Market Hall. Lantern Books has **48 bookings for 60 seats**. River Room can hold the same audience. By 16:00 the organizer must correct the venue, preserve every reservation and contact each guest once.
+
+![Eight stages of the Lantern Books event journey and the capabilities supporting them](https://raw.githubusercontent.com/Endeavoury/ArchiYAML/master/example/google/google.svg)
+
+[Open the live Google demo](https://endeavoury.github.io/ArchiYAML/#view/overview) or [explore US Intelligence](https://endeavoury.github.io/ArchiYAML/intelligence/).
+
+## Open the example
+
+From the repository root, start both examples with Docker Compose. The override mounts their manifests and element directories read-only. It uses Compose’s `!override` tag.
+
+```sh
+docker compose -f compose.yaml -f compose.examples.yaml up --build -d --wait
+```
+
+Open [Google locally](http://127.0.0.1:8080/?project=google.yaml#view/overview) and follow the blue stages clockwise. Select an element for its **Sources**, **Other views** and **Connections**. Switch to [US Intelligence](http://127.0.0.1:8080/?project=intelligence.yaml#view/overview) with the project picker. Stop the viewer with `docker compose -f compose.yaml -f compose.examples.yaml down`.
+
+Google is the default example. To load it alone, run `docker compose up --build -d --wait`. The [manifest](https://github.com/Endeavoury/ArchiYAML/blob/master/example/google/google.yaml) references the [google-elements](https://github.com/Endeavoury/ArchiYAML/tree/master/example/google/google-elements) directory. The distinct folder name lets the two models share a read-only workspace without mixing their elements.
+
+## Start with Google
+
+[Google businesses](https://endeavoury.github.io/ArchiYAML/#view/google-businesses) and [Google Services and Google Cloud](https://endeavoury.github.io/ArchiYAML/#view/business-model) use [Alphabet’s 2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm) for reporting context. The five groups below organize [public products](https://about.google/products/) around this exercise. They are teaching categories. The examples of roles, record fields and handoffs belong to the bookshop.
+
+| Portfolio | Products and tools | Explore |
+| --- | --- | --- |
+| Discovery and local presence | Search, Maps, Business Profile, YouTube | [Roles](https://endeavoury.github.io/ArchiYAML/#view/discovery-roles) · [Records](https://endeavoury.github.io/ArchiYAML/#view/discovery-records) · [Services](https://endeavoury.github.io/ArchiYAML/#view/discovery-services) · [Data](https://endeavoury.github.io/ArchiYAML/#view/discovery-data) |
+| Promotion and measurement | Ads, Tag Manager, Analytics, Search Console | [Roles](https://endeavoury.github.io/ArchiYAML/#view/growth-roles) · [Records](https://endeavoury.github.io/ArchiYAML/#view/growth-records) · [Services](https://endeavoury.github.io/ArchiYAML/#view/growth-services) · [Data](https://endeavoury.github.io/ArchiYAML/#view/growth-data) |
+| Workspace collaboration | Sheets, Drive, Calendar, Gmail | [Roles](https://endeavoury.github.io/ArchiYAML/#view/workspace-roles) · [Records](https://endeavoury.github.io/ArchiYAML/#view/workspace-records) · [Services](https://endeavoury.github.io/ArchiYAML/#view/workspace-services) · [Data](https://endeavoury.github.io/ArchiYAML/#view/workspace-data) |
+| Client experience and AI | Chrome DevTools, Android App Links, Play Console, Gemini API | [Roles](https://endeavoury.github.io/ArchiYAML/#view/experience-roles) · [Records](https://endeavoury.github.io/ArchiYAML/#view/experience-records) · [Services](https://endeavoury.github.io/ArchiYAML/#view/experience-services) · [Data](https://endeavoury.github.io/ArchiYAML/#view/experience-data) |
+| Cloud and data | Cloud Run, Cloud SQL, Pub/Sub, BigQuery | [Roles](https://endeavoury.github.io/ArchiYAML/#view/cloud-roles) · [Records](https://endeavoury.github.io/ArchiYAML/#view/cloud-records) · [Services](https://endeavoury.github.io/ArchiYAML/#view/cloud-services) · [Data](https://endeavoury.github.io/ArchiYAML/#view/cloud-data) |
+
+## Investigate the venue change
+
+1. **Check the source of truth.** The [approved schedule](https://github.com/Endeavoury/ArchiYAML/blob/master/example/google/google-elements/rec-sheets.yaml) changes at 13:15. The page shows River Room at 13:30. Compare [the shop address and the event address](https://endeavoury.github.io/ArchiYAML/#view/channel-audit). The shop still trades at its usual location.
+2. **Explain the stale result.** At 14:10 the reader sees Market Hall. Follow [Correct page, stale result](https://endeavoury.github.io/ArchiYAML/#view/search-lag) to the [inspection note](https://github.com/Endeavoury/ArchiYAML/blob/master/example/google/google-elements/rec-console.yaml). The observed crawl predates the update. Compare [the Search stages](https://endeavoury.github.io/ArchiYAML/#view/search-observations) with [Google’s description of crawling, indexing and serving](https://developers.google.com/search/docs/fundamentals/how-search-works).
+3. **Test a second delivery.** Follow [Duplicate change rehearsal](https://endeavoury.github.io/ArchiYAML/#view/retry) from Pub/Sub to the worker. Compare the incoming event and revision with the booking key in notice history. The [dispatch receipt](https://github.com/Endeavoury/ArchiYAML/blob/master/example/google/google-elements/rec-gmail.yaml) records 47 successful submissions and one exception. Retry only the exception. Submission alone cannot establish that a guest received the email.
+4. **Reconcile the counts.** Compare [48 bookings with 35 measured events](https://endeavoury.github.io/ArchiYAML/#view/outcomes). The ledger leaves 12 seats available. The 13-count difference cannot tell you who declined measurement. Follow [Optional analytics](https://endeavoury.github.io/ArchiYAML/#view/choice) to see where the two totals meet.
+5. **Decide what to release.** The [Android check](https://github.com/Endeavoury/ArchiYAML/blob/master/example/google/google-elements/rec-android.yaml) still opens an old venue card. Keep the candidate app on its test track. Use [Roll back the site](https://endeavoury.github.io/ArchiYAML/#view/rollbacks) to distinguish a code rollback from reversing the venue approval.
+
+![Change worker comparing revisions with the booking ledger and notice history](https://raw.githubusercontent.com/Endeavoury/ArchiYAML/master/example/google/retry.svg)
+
+## Compare architecture levels
+
+All 265 elements appear in at least two of the 84 views. The 465 relationships use all 11 supported relationship types. To compare the two examples, search for any of the following shared viewpoints.
+
+| Architecture level | Recommended view | ArchiMate viewpoint |
+| --- | --- | --- |
+| Enterprise | [Business strategy](https://endeavoury.github.io/ArchiYAML/#view/business-strategy) | Strategy |
+| Enterprise | [Business capability map](https://endeavoury.github.io/ArchiYAML/#view/business-capability-map) | Capability Map |
+| Enterprise | [Enterprise value streams](https://endeavoury.github.io/ArchiYAML/#view/enterprise-value-streams) | Value Stream |
+| Enterprise | [Strategic objectives](https://endeavoury.github.io/ArchiYAML/#view/strategic-objectives) | Goal Realization |
+| Enterprise | [Enterprise landscape](https://endeavoury.github.io/ArchiYAML/#view/enterprise-landscape) | Layered |
+| Enterprise | [Transformation roadmap](https://endeavoury.github.io/ArchiYAML/#view/transformation-roadmap) | Implementation and Migration |
+| Domain | [Domain capability map](https://endeavoury.github.io/ArchiYAML/#view/domain-capability-map) | Capability Map |
+| Domain | [Domain business processes](https://endeavoury.github.io/ArchiYAML/#view/domain-business-processes) | Business Process Cooperation |
+| Domain | [Domain application landscape](https://endeavoury.github.io/ArchiYAML/#view/domain-application-landscape) | Application Cooperation |
+| Domain | [Domain information model](https://endeavoury.github.io/ArchiYAML/#view/domain-information-model) | Information Structure |
+| Domain | [Domain services](https://endeavoury.github.io/ArchiYAML/#view/domain-services) | Service Realization |
+| Domain | [Domain target architecture](https://endeavoury.github.io/ArchiYAML/#view/domain-target-architecture) | Layered |
+| Solution | [Solution context](https://endeavoury.github.io/ArchiYAML/#view/solution-context) | Layered |
+| Solution | [Requirements traceability](https://endeavoury.github.io/ArchiYAML/#view/requirements-traceability) | Requirement Realization |
+| Solution | [Business-to-application mapping](https://endeavoury.github.io/ArchiYAML/#view/business-to-application-mapping) | Application Usage |
+| Solution | [Application integration](https://endeavoury.github.io/ArchiYAML/#view/application-integration) | Application Cooperation |
+| Solution | [Solution data model](https://endeavoury.github.io/ArchiYAML/#view/solution-data-model) | Information Structure |
+| Solution | [Infrastructure dependencies](https://endeavoury.github.io/ArchiYAML/#view/infrastructure-dependencies) | Technology Usage |
+| Solution | [Solution migration](https://endeavoury.github.io/ArchiYAML/#view/solution-migration) | Migration |
+| System | [Internal component architecture](https://endeavoury.github.io/ArchiYAML/#view/internal-component-architecture) | Application Structure |
+| System | [System interfaces](https://endeavoury.github.io/ArchiYAML/#view/system-interfaces) | Application Cooperation |
+| System | [System data structure](https://endeavoury.github.io/ArchiYAML/#view/system-data-structure) | Information Structure |
+| System | [Infrastructure architecture](https://endeavoury.github.io/ArchiYAML/#view/infrastructure-architecture) | Technology |
+| System | [Deployment architecture](https://endeavoury.github.io/ArchiYAML/#view/deployment-architecture) | Implementation and Deployment |
+| System | [Technical service dependencies](https://endeavoury.github.io/ArchiYAML/#view/technical-service-dependencies) | Technology Usage |
+
+## Edit and verify
+
+Use Python 3.11+, Node.js 22+ and the repository root. The [pytest suite](https://github.com/Endeavoury/ArchiYAML/blob/master/example/google/test_google.py) follows the `test_*.py` convention. It checks sources, connectivity, record access, exports, shared viewpoints and individual view loading. The frontend test renders every diagram. The preview commands use the same renderer as the viewer.
+
+```sh
+python -m pip install . pytest
+npm ci --prefix src/frontend
+demo="$PWD/example/google"
+archyaml validate "$demo/google.yaml" --strict
+archyaml export "$demo/google.yaml" --strict --json > "$demo/exports/google.json"
+archyaml view "$demo/google.yaml" overview --json > "$demo/exports/overview.json"
+python -m pytest -q "$demo"
+ARCHYAML_TEST_MODEL="$demo/exports/google.json" npm test --prefix src/frontend
+npm run preview --prefix src/frontend -- "$demo/google.yaml" overview "$demo/google.svg"
+npm run preview --prefix src/frontend -- "$demo/google.yaml" retry "$demo/retry.svg"
+```
+
+The [static viewer build](https://github.com/Endeavoury/ArchiYAML/wiki/Viewer#github-pages) uses this project by default. Run `npm run pages --prefix src/frontend` from the repository root. Select the project name in the header to switch between Google and US Intelligence.
+
+---
+
+[View source Markdown](https://github.com/Endeavoury/ArchiYAML/blob/master/example/google/README.md) · [Wiki home](https://github.com/Endeavoury/ArchiYAML/wiki/Home)

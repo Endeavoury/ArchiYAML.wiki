@@ -1,0 +1,44 @@
+# Upgrade an ArchiYAML deployment
+
+Choose a target from the [changelog](https://github.com/Endeavoury/ArchiYAML/wiki/Changelog). Check its [security status](https://github.com/Endeavoury/ArchiYAML/wiki/Security-policy#security-status-by-release), license and [runtime requirements](https://github.com/Endeavoury/ArchiYAML/wiki/Compatibility) before changing an installation.
+
+## Before changing versions
+
+Record the current image tags or digests, Helm values, CLI version and project revision. Keep a separate copy of the complete project directory, including element files. Record the IDs of a representative view and a relationship readers use.
+
+For a reproducible rehearsal, use this bundled project with the old CLI, then run the same commands with the new CLI in a separate environment.
+
+```sh
+archyaml validate tests/fixtures/orders.yaml --strict
+archyaml view tests/fixtures/orders.yaml overview --json
+archyaml export tests/fixtures/orders.yaml
+```
+
+Compare model IDs, relationship endpoints, view membership and warnings. Repeat with a copy of your own project and its view ID. Keep the original YAML under version control.
+
+## Changes to check
+
+| Upgrade | What to check |
+| --- | --- |
+| 0.2.0 to 0.2.1 | Update scripts that refer to the former source layout. See the [directory map](https://github.com/Endeavoury/ArchiYAML/wiki/Contributing#repository-layout). |
+| Through 0.4.0 | Set the intended model directory explicitly if a deployment relied on the previous default example. Review the license bundled with the target version. |
+| Through 0.4.1 | Exercise browser uploads separately from mounted projects. Check the in-memory file and request limits. |
+| 0.4.1 to 0.5.0 | Reinstall Python dependencies or use the matching release images. Run `npm ci --prefix src/frontend` for frontend development. No YAML rewrite is required for this dependency update. |
+
+## Upgrade from 0.5.0 through 1.0.0
+
+Existing YAML projects need no bulk conversion. Run strict validation before and after the upgrade. The relationship table expanded from 67 to 260 verified combinations in 0.6.0. Previously unchecked links can become verified denials or allowances. The optional key `model.properties.archyaml.decisions` is now reserved for [linked decisions](https://github.com/Endeavoury/ArchiYAML/wiki/Decision-template). Review existing uses of that key.
+
+Install the matching CLI and client skill archives together. The authoring helper uses the CLI package's project writer. Clients that restrict MCP tools by name can opt into [analysis](https://github.com/Endeavoury/ArchiYAML/wiki/MCP#cross-layer-analysis), `compare_models` and `get_quality_report`. No changes to the HTTP endpoint are needed.
+
+For SQLite users, export to a fresh folder and commit the reviewed YAML before switching versions. Retain the database separately. Older releases can consume the YAML format but cannot open the workspace database. To revert an edit within 1.0 use [revision history](https://github.com/Endeavoury/ArchiYAML/wiki/Workspace#review-and-undo).
+
+## Verify and roll back
+
+Install the [matching packages](https://github.com/Endeavoury/ArchiYAML/wiki/Releases), keeping the API and viewer on the same release. Compare the project listing, open the selected view and follow the relationship in both directions. Check MCP access separately if enabled.
+
+If a regression blocks deployment, restore the previous image references and configuration, then restore the saved project revision if it changed. Review security implications before re-enabling an older service. Report a sanitized [reproduction](https://github.com/Endeavoury/ArchiYAML/wiki/Support).
+
+---
+
+[View source Markdown](https://github.com/Endeavoury/ArchiYAML/blob/master/docs/migration.md) · [Wiki home](https://github.com/Endeavoury/ArchiYAML/wiki/Home)

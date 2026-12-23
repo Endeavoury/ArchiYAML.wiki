@@ -1,0 +1,79 @@
+# ArchiYAML changelog
+
+This history follows published tags. See [security status by release](https://github.com/Endeavoury/ArchiYAML/wiki/Security-policy#security-status-by-release) for audit results and the [migration guide](https://github.com/Endeavoury/ArchiYAML/wiki/Migration) before upgrading.
+
+## Unreleased
+
+## [1.1.0](https://github.com/Endeavoury/ArchiYAML/releases/tag/v1.1.0)
+
+- Browse models in a full-screen [terminal interface](https://github.com/Endeavoury/ArchiYAML/wiki/CLI) and create, edit, rename, clone and delete YAML records and views.
+- Explore relationships, query metadata, generate views, inspect model quality and preview changes in a local browser.
+- Add validated editor drafts, local undo and redo, named snapshots, project contexts and shell completion. Commands default to `architecture.yaml`.
+- The CLI now stores edit history outside the project. See [history and privacy](https://github.com/Endeavoury/ArchiYAML/wiki/CLI#quality-and-history) before editing sensitive models.
+
+## [1.0.1](https://github.com/Endeavoury/ArchiYAML/releases/tag/v1.0.1)
+
+- Choose SVG, PNG or PDF from a single Export button in the viewer.
+
+## [1.0.0](https://github.com/Endeavoury/ArchiYAML/releases/tag/v1.0.0)
+
+- Publish [1.x compatibility guarantees](https://github.com/Endeavoury/ArchiYAML/wiki/Compatibility#1x-compatibility-contract) and the CLI, REST and MCP interface snapshot.
+- Add a [shared workspace](https://github.com/Endeavoury/ArchiYAML/wiki/Workspace) with revision checks, layout editing, history, rollback and an opt-in local MCP editor.
+- Enable view-scoped AI questions with a local Ollama model and EC2 discovery from the AWS CLI or saved inventory.
+- Improve narrow-screen controls, PDF handling, policy diagnostics and XML import checks. See [migration notes](https://github.com/Endeavoury/ArchiYAML/wiki/Migration) before upgrading.
+
+## [1.0.0-rc.1](https://github.com/Endeavoury/ArchiYAML/releases/tag/v1.0.0-rc.1)
+
+- Preview SQLite collaboration, local MCP editing, AI chat and AWS inventory reconciliation.
+
+## [0.9.0](https://github.com/Endeavoury/ArchiYAML/releases/tag/v0.9.0)
+
+- Add policy checks, quality reports, diagram downloads and ArchiMate XML exchange.
+
+## [0.8.0](https://github.com/Endeavoury/ArchiYAML/releases/tag/v0.8.0)
+
+- Compare models by stable ID and link architectural decisions to records.
+
+## [0.7.0](https://github.com/Endeavoury/ArchiYAML/releases/tag/v0.7.0)
+
+- Trace bounded dependency paths across layers with the CLI, API, viewer and five new MCP tools.
+
+## [0.6.0](https://github.com/Endeavoury/ArchiYAML/releases/tag/v0.6.0)
+
+- Add project starters, structured diagnostics and verified relationship checks.
+
+- The release workflow retries Helm uploads and compares the registry download with the tested package.
+- The README displays CI, release, CodeQL and dependency audit badges.
+- Contributor templates, architecture diagrams and operating guides are available from the [documentation index](https://github.com/Endeavoury/ArchiYAML/wiki/Home#documentation).
+
+## [0.5.0](https://github.com/Endeavoury/ArchiYAML/releases/tag/v0.5.0)
+
+- Raised minimum versions for Python dependencies including PyYAML, jsonschema, Flask and Uvicorn. Reinstall dependencies when upgrading a source checkout.
+- Updated the viewer build to Node 26 and the web server to Caddy 2.11. The Angular build remains on TypeScript 6.0.x.
+- Updated GitHub Actions, added release security records and improved detection of changed Pages files.
+
+## [0.4.1](https://github.com/Endeavoury/ArchiYAML/releases/tag/v0.4.1)
+
+- Moved browser uploads into request memory and introduced dependency audits before publication.
+- Added a project picker to the public demos. Stable releases publish both examples to GitHub Pages.
+
+## [0.4.0](https://github.com/Endeavoury/ArchiYAML/releases/tag/v0.4.0)
+
+- Added the Google example alongside the Intelligence Cycle and made Google the default project.
+- Adopted the [source-available license](https://github.com/Endeavoury/ArchiYAML/wiki/License). Review the terms shipped with each version.
+
+## [0.2.1](https://github.com/Endeavoury/ArchiYAML/releases/tag/v0.2.1)
+
+- Grouped implementation files under `src/` and reorganized the documentation. Check paths in local scripts.
+
+## [0.2.0](https://github.com/Endeavoury/ArchiYAML/releases/tag/v0.2.0)
+
+- Introduced the Angular viewer and expanded the system-level modeling example.
+
+## [0.1.0](https://github.com/Endeavoury/ArchiYAML/releases/tag/v0.1.0)
+
+- First tagged distribution of the CLI, Docker images, Helm chart and client skills.
+
+---
+
+[View source Markdown](https://github.com/Endeavoury/ArchiYAML/blob/master/CHANGELOG.md) · [Wiki home](https://github.com/Endeavoury/ArchiYAML/wiki/Home)
