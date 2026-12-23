@@ -19,7 +19,7 @@ flowchart LR
   W --> S[SVG diagram]
 ```
 
-For example, the [orders manifest](https://github.com/Endeavoury/ArchiYAML/blob/master/tests/fixtures/orders.yaml) references `tracking.yaml` in a view and `tracking` in a relationship. The [loader](https://github.com/Endeavoury/ArchiYAML/blob/master/src/backend/archyaml/project.py) checks the filename against the ID and expands the project. The [validator](https://github.com/Endeavoury/ArchiYAML/blob/master/src/backend/archyaml/validation.py) checks the graph. The [renderer](https://github.com/Endeavoury/ArchiYAML/blob/master/src/frontend/web/diagram.js) lays out the selected nodes and edges.
+For example, the [orders manifest](https://github.com/Endeavoury/ArchiYAML/blob/master/tests/fixtures/orders.yaml) references `tracking.yaml` in a view and `tracking` in a relationship. The [loader](https://github.com/Endeavoury/ArchiYAML/blob/master/src/backend/archiyaml/project.py) checks the filename against the ID and expands the project. The [validator](https://github.com/Endeavoury/ArchiYAML/blob/master/src/backend/archiyaml/validation.py) checks the graph. The [renderer](https://github.com/Endeavoury/ArchiYAML/blob/master/src/frontend/web/diagram.js) lays out the selected nodes and edges.
 
 ## Deployment paths
 

@@ -6,8 +6,8 @@ Choose the authoring skill when a client should create or edit YAML in a workspa
 
 | Task | Codex | Claude Code | Access needed |
 | --- | --- | --- | --- |
-| Author local YAML | `$archyaml` | `/archyaml` | Workspace files and an installed CLI |
-| Explore a model | `$archyaml-context` | `/archyaml-context` | Configured read-only MCP connection |
+| Author local YAML | `$archiyaml` | `/archiyaml` | Workspace files and an installed CLI |
+| Explore a model | `$archiyaml-context` | `/archiyaml-context` | Configured read-only MCP connection |
 
 Use the [release skill archives](https://github.com/Endeavoury/ArchiYAML/wiki/Releases#install-the-skills) or the repository's [authoring](https://github.com/Endeavoury/ArchiYAML/wiki/Authoring-skill) and [context](https://github.com/Endeavoury/ArchiYAML/wiki/Context-skill) skills. Follow the [MCP configuration guide](https://github.com/Endeavoury/ArchiYAML/wiki/MCP#connect) for the endpoint and client settings.
 

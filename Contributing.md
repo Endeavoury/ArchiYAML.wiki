@@ -7,13 +7,13 @@ Choose a [bug report](https://github.com/Endeavoury/ArchiYAML/blob/master/.githu
 | Project | Contents |
 | --- | --- |
 | [src/frontend](https://github.com/Endeavoury/ArchiYAML/tree/master/src/frontend) | Angular viewer, diagram renderer and browser tests |
-| [src/backend](https://github.com/Endeavoury/ArchiYAML/tree/master/src/backend) | Python library and CLI in `archyaml/`, REST and MCP servers in `api/` |
+| [src/backend](https://github.com/Endeavoury/ArchiYAML/tree/master/src/backend) | Python library and CLI in `archiyaml/`, REST and MCP servers in `api/` |
 | [src/contract](https://github.com/Endeavoury/ArchiYAML/tree/master/src/contract) | Shared type catalog, validation rules, schemas and YAML templates |
 | [src/skill](https://github.com/Endeavoury/ArchiYAML/tree/master/src/skill) | Authoring and context skills linked from `.agents/skills` and `.claude/skills` |
 | [example/intelligence](https://github.com/Endeavoury/ArchiYAML/tree/master/example/intelligence) | Standalone Intelligence Cycle model, diagrams, exports and example tests |
 | [example/google](https://github.com/Endeavoury/ArchiYAML/tree/master/example/google) | Google product portfolio, Lantern Books exercise, exports and tests |
 
-Run commands from the repository root. Shared tests, generation tools and Helm charts live in [tests](https://github.com/Endeavoury/ArchiYAML/tree/master/tests), [tools](https://github.com/Endeavoury/ArchiYAML/tree/master/tools) and [charts](https://github.com/Endeavoury/ArchiYAML/tree/master/charts). Compose defaults to the Google example. Set `ARCHYAML_MODELS=./models` to serve local models or point the variable at another project directory.
+Run commands from the repository root. Shared tests, generation tools and Helm charts live in [tests](https://github.com/Endeavoury/ArchiYAML/tree/master/tests), [tools](https://github.com/Endeavoury/ArchiYAML/tree/master/tools) and [charts](https://github.com/Endeavoury/ArchiYAML/tree/master/charts). Compose defaults to the Google example. Set `ARCHIYAML_MODELS=./models` to serve local models or point the variable at another project directory.
 
 ## Development setup
 
