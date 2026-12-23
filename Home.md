@@ -9,7 +9,7 @@
 
 [Google demo](https://endeavoury.github.io/ArchiYAML/) · [US Intelligence demo](https://endeavoury.github.io/ArchiYAML/intelligence/) · [Getting started](https://github.com/Endeavoury/ArchiYAML/wiki/Getting-started) · [Type reference](https://github.com/Endeavoury/ArchiYAML/wiki/Type-reference) · [Releases](https://github.com/Endeavoury/ArchiYAML/releases) · [Contribute](#contribute)
 
-This branch uses the `archiyaml` command and `apiVersion: archiyaml/v1`. If you use v1.1.0 or earlier, see the [migration guide](https://github.com/Endeavoury/ArchiYAML/wiki/Migration#rename-the-cli-and-resource-namespace).
+**2.0.0 is a major release because the CLI and YAML namespace changed.** Use `archiyaml` and `apiVersion: archiyaml/v1`. If you use v1.1.0 or earlier, see the [migration guide](https://github.com/Endeavoury/ArchiYAML/wiki/Migration#rename-the-cli-and-resource-namespace).
 
 ## How it works
 
@@ -17,7 +17,7 @@ Each element lives in its own YAML file. Relationships use stable IDs and views 
 
 The Python library and CLI validate models and export JSON. The web viewer renders interactive diagrams. Applications can query the REST API, and AI agents can explore the same model through read-only MCP tools.
 
-## Explore 1.1
+## Explore 2.0
 
 | Goal | Start here |
 | --- | --- |

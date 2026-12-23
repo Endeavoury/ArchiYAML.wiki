@@ -25,13 +25,13 @@ Use `npm ci` with the lockfile. When upgrading Angular, check the TypeScript pee
 
 The package version, file format and ArchiMate language version are separate. See [modeling guidelines](https://github.com/Endeavoury/ArchiYAML/wiki/Modeling-guidelines) and [ArchiMate coverage](https://github.com/Endeavoury/ArchiYAML/wiki/ArchiMate-coverage).
 
-The unreleased [namespace change](https://github.com/Endeavoury/ArchiYAML/wiki/Migration#rename-the-cli-and-resource-namespace) breaks compatibility with YAML resources from releases through v1.1.0.
+The 2.0.0 [namespace change](https://github.com/Endeavoury/ArchiYAML/wiki/Migration#rename-the-cli-and-resource-namespace) breaks compatibility with YAML resources from releases through v1.1.0.
 
-## 1.x compatibility contract
+## 2.x compatibility contract
 
 The [interface snapshot](https://github.com/Endeavoury/ArchiYAML/blob/master/docs/contracts.json) lists CLI arguments, REST routes and read-only HTTP MCP input schemas. See the [API response guide](https://github.com/Endeavoury/ArchiYAML/wiki/REST-API), [MCP tools](https://github.com/Endeavoury/ArchiYAML/wiki/MCP), [resource mapping](https://github.com/Endeavoury/ArchiYAML/wiki/YAML-resources) and [normalized JSON schema](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/model.schema.json). The CLI returns 0 on success, 1 for failed operations or validation errors and 2 for invalid argument syntax. JSON consumers should ignore unrecognized fields.
 
-Within 1.x, existing documented fields, tool names, CLI options and routes retain their meaning. New optional fields and commands may appear. Deprecations are announced in the changelog with migration instructions before removal in a major release. Verified relationship checks may expand. Review validation changes before upgrading CI. Experimental workspace features, AI provider responses and visual layout coordinates can evolve independently.
+Within 2.x, existing documented fields, tool names, CLI options and routes retain their meaning. New optional fields and commands may appear. Deprecations are announced in the changelog with migration instructions before removal in a major release. Verified relationship checks may expand. Review validation changes before upgrading CI. Experimental workspace features, AI provider responses and visual layout coordinates can evolve independently.
 
 Maintainers regenerate the snapshot with `PYTHONPATH=src:src/backend python tools/contracts.py` after reviewing intentional changes. Run `python -m pytest -q tests/test_workspace.py` to check the snapshot and all three input formats.
 
