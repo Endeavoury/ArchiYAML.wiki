@@ -1,0 +1,70 @@
+# Triggering
+
+[All kinds](https://github.com/Endeavoury/ArchiYAML/wiki/ArchiMate-examples) · [YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/dynamic/Triggering.yaml) · [Resource fields](https://github.com/Endeavoury/ArchiYAML/wiki/YAML-resources)
+
+**Triggering** · ArchiMate 3.2 relationship · `dynamic`
+
+One occurrence or behavior precedes or causes another in time.
+
+## When to use it
+
+What starts or precedes the next behavior?
+
+**Related kind** · [Flow](https://github.com/Endeavoury/ArchiYAML/wiki/Flow) — Something passes from a sender to a receiver, such as a package, message or payment.
+
+## Example
+
+Receipt of an order starts fulfillment once payment is confirmed. The event precedes the process it triggers.
+
+| Field | Role | Example endpoint | Kind |
+| --- | --- | --- | --- |
+| `spec.source` | predecessor | [Order received](https://github.com/Endeavoury/ArchiYAML/blob/master/tests/fixtures/relationship-elements/received.yaml) (`received`) | [BusinessEvent](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessEvent) |
+| `spec.target` | successor | [Fulfill order](https://github.com/Endeavoury/ArchiYAML/blob/master/tests/fixtures/relationship-elements/fulfill.yaml) (`fulfill`) | [BusinessProcess](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessProcess) |
+
+Add the list item to `spec.relationships` in your manifest, as in the [complete relationship example](https://github.com/Endeavoury/ArchiYAML/blob/master/tests/fixtures/relationships.yaml). Use endpoint IDs without the `.yaml` extension. Show the link in a view with `ref: triggering` in `edges` and include both endpoints in `nodes`.
+
+```yaml
+- apiVersion: archyaml/v1
+  kind: Triggering
+  metadata:
+    name: triggering
+    title: Order received → Fulfill order
+    description: One occurrence or behavior precedes or causes another in time.
+    labels:
+      domain: logistics
+      portfolio: delivery
+    annotations:
+      example.org/review-cycle: quarterly
+      archyaml.io/kind-ref: archyaml://catalog/archimate/3.2/Triggering
+    tags:
+    - orders
+    - dynamic
+    links:
+    - title: Architecture handbook
+      url: https://example.org/docs/fulfillment
+  spec:
+    source: received
+    target: fulfill
+    owner: fulfillment-operations
+    system: order-fulfillment
+    lifecycle: production
+    properties:
+      condition: Payment confirmed
+```
+
+## Adapt the template
+
+Choose a unique `metadata.name` and a descriptive `metadata.title`. Replace the sample owner, labels, links and `spec.properties` with project data or remove the optional fields.
+
+```sh
+archyaml describe Triggering
+archyaml template Triggering --output triggering.yaml
+```
+
+Run the commands in a scratch directory with the [CLI installed](https://github.com/Endeavoury/ArchiYAML/wiki/Installation#install-the-cli). The template command creates a new file and refuses to overwrite an existing one.
+
+[Vocabulary source](https://github.com/Endeavoury/ArchiYAML/wiki/Sources#kind-definitions-and-provenance) · The Open Group, N221, p. 2.
+
+---
+
+[View source Markdown](https://github.com/Endeavoury/ArchiYAML/blob/master/docs/kinds/Triggering/README.md) · [Wiki home](https://github.com/Endeavoury/ArchiYAML/wiki/Home)

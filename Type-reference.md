@@ -1,6 +1,6 @@
 # ArchiMate 3.2 type reference
 
-Generated from [catalog.yaml](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/catalog.yaml). See the [machine-readable kind index](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/kinds.json) and [verification notes](https://github.com/Endeavoury/ArchiYAML/wiki/Sources).
+[Browse individual guides and examples](https://github.com/Endeavoury/ArchiYAML/wiki/ArchiMate-examples). Generated from [catalog.yaml](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/catalog.yaml). See the [machine-readable kind index](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/kinds.json) and [verification notes](https://github.com/Endeavoury/ArchiYAML/wiki/Sources).
 
 Save each element or junction as its own file named `<id>.yaml` in the element directory. Copy relationship list items into `relationships`. Set `metadata.name` to a stable ID and edit `metadata.title` for display. See the [resource guide](https://github.com/Endeavoury/ArchiYAML/wiki/YAML-resources) for field meanings and optional example data.
 
@@ -34,11 +34,15 @@ Relationships point from `spec.source` to `spec.target` by ID. Undirected Associ
 
 ## motivation in `elements`
 
-### [Stakeholder](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Stakeholder.yaml)
+### [Stakeholder](https://github.com/Endeavoury/ArchiYAML/wiki/Stakeholder)
 
 An interest represented by a person, team or organization affected by architectural choices.
 
 Whose concerns should guide the change? Compare [`BusinessActor`](#businessactor). See N221, p. 3.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Stakeholder.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Stakeholder#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -72,11 +76,15 @@ spec:
     reviewCadence: monthly
 ```
 
-### [Driver](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Driver.yaml)
+### [Driver](https://github.com/Endeavoury/ArchiYAML/wiki/Driver)
 
 A condition inside or outside the organization that creates pressure to set goals or make changes.
 
 What is prompting the organization to act? Compare [`Assessment`](#assessment). See N221, p. 3.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Driver.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Driver#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -108,11 +116,15 @@ spec:
     annualIncreasePercent: 12
 ```
 
-### [Assessment](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Assessment.yaml)
+### [Assessment](https://github.com/Endeavoury/ArchiYAML/wiki/Assessment)
 
 A conclusion reached by evaluating the enterprise in light of a driver.
 
 What did analysis of the current situation reveal? Compare [`Driver`](#driver). See N221, p. 3.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Assessment.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Assessment#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -143,11 +155,15 @@ spec:
     impact: high
 ```
 
-### [Goal](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Goal.yaml)
+### [Goal](https://github.com/Endeavoury/ArchiYAML/wiki/Goal)
 
 A direction or future state that stakeholders want the organization to pursue.
 
 What should the organization achieve? Compare [`Outcome`](#outcome). See N221, p. 3.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Goal.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Goal#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -179,11 +195,15 @@ spec:
     target: 48
 ```
 
-### [Outcome](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Outcome.yaml)
+### [Outcome](https://github.com/Endeavoury/ArchiYAML/wiki/Outcome)
 
 A consequence or result of a situation, decision or action, whether intended or incidental.
 
 What effect would we expect or observe? Compare [`Goal`](#goal). See N221, p. 3.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Outcome.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Outcome#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -215,11 +235,15 @@ spec:
     period: 2026-Q3
 ```
 
-### [Principle](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Principle.yaml)
+### [Principle](https://github.com/Endeavoury/ArchiYAML/wiki/Principle)
 
 A general expectation that guides design decisions across systems in a defined context.
 
 Which rule should guide every design in scope? Compare [`Requirement`](#requirement). See N221, p. 4.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Principle.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Principle#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -251,11 +275,15 @@ spec:
     exceptionAuthority: data-governance
 ```
 
-### [Requirement](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Requirement.yaml)
+### [Requirement](https://github.com/Endeavoury/ArchiYAML/wiki/Requirement)
 
 A specific property or behavior needed from a particular system in the architecture.
 
 What must this system provide or satisfy? Compare [`Principle`](#principle). See N221, p. 4.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Requirement.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Requirement#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -287,11 +315,15 @@ spec:
     acceptance: Notify the customer within five minutes
 ```
 
-### [Constraint](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Constraint.yaml)
+### [Constraint](https://github.com/Endeavoury/ArchiYAML/wiki/Constraint)
 
 A boundary on architectural choices, implementation work or the way a solution can be realized.
 
 Which options or conditions are ruled out? Compare [`Requirement`](#requirement). See N221, p. 4.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Constraint.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Constraint#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -324,11 +356,15 @@ spec:
     - EU
 ```
 
-### [Meaning](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Meaning.yaml)
+### [Meaning](https://github.com/Endeavoury/ArchiYAML/wiki/Meaning)
 
 The interpretation or knowledge attached to a concept within a particular context.
 
 What does this term signify to this audience? Compare [`Value`](#value). See N221, p. 4.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Meaning.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Meaning#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -360,11 +396,15 @@ spec:
     code: SHIPPED
 ```
 
-### [Value](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Value.yaml)
+### [Value](https://github.com/Endeavoury/ArchiYAML/wiki/Value)
 
 The worth or usefulness that a party attributes to a concept in context.
 
 Why is this result valuable to its recipient? Compare [`Outcome`](#outcome). See N221, p. 4.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/motivation/Value.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Value#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -397,11 +437,15 @@ spec:
 
 ## strategy in `elements`
 
-### [Resource](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/strategy/Resource.yaml)
+### [Resource](https://github.com/Endeavoury/ArchiYAML/wiki/Resource)
 
 An asset a person or organization controls and can put to use in pursuit of a strategy.
 
 What do we have available to use? Compare [`Capability`](#capability). See N221, p. 5.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/strategy/Resource.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Resource#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -433,11 +477,15 @@ spec:
     availability: weekdays
 ```
 
-### [Capability](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/strategy/Capability.yaml)
+### [Capability](https://github.com/Endeavoury/ArchiYAML/wiki/Capability)
 
 An ability possessed by an organization, person or system that can be exercised in different ways.
 
 What can this party or system do? Compare [`BusinessFunction`](#businessfunction). See N221, p. 5.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/strategy/Capability.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Capability#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -469,11 +517,15 @@ spec:
     targetMaturity: 4
 ```
 
-### [ValueStream](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/strategy/ValueStream.yaml)
+### [ValueStream](https://github.com/Endeavoury/ArchiYAML/wiki/ValueStream)
 
 A progression of activities whose combined result delivers value to a customer or other stakeholder.
 
 Through which stages is value created for the recipient? Compare [`BusinessProcess`](#businessprocess). See N221, p. 5.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/strategy/ValueStream.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/ValueStream#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -508,11 +560,15 @@ spec:
     beneficiary: buyer
 ```
 
-### [CourseOfAction](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/strategy/CourseOfAction.yaml)
+### [CourseOfAction](https://github.com/Endeavoury/ArchiYAML/wiki/CourseOfAction)
 
 A strategic approach that arranges resources and capabilities to pursue a goal.
 
 How will the organization use its abilities and assets to reach the goal? Compare [`WorkPackage`](#workpackage). See N221, p. 5.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/strategy/CourseOfAction.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/CourseOfAction#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -546,11 +602,15 @@ spec:
 
 ## business in `elements`
 
-### [BusinessActor](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessActor.yaml)
+### [BusinessActor](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessActor)
 
 A person, organizational unit or other business entity able to carry out business behavior.
 
 Who performs the work? Compare [`BusinessRole`](#businessrole). See N221, p. 6.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessActor.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessActor#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -582,11 +642,15 @@ spec:
     region: north
 ```
 
-### [BusinessRole](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessRole.yaml)
+### [BusinessRole](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessRole)
 
 A set of responsibilities or a part in an activity that a business actor can take on.
 
 In what capacity does the actor participate? Compare [`BusinessActor`](#businessactor). See N221, p. 6.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessRole.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessRole#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -619,11 +683,15 @@ spec:
     - confirm departure
 ```
 
-### [BusinessCollaboration](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessCollaboration.yaml)
+### [BusinessCollaboration](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessCollaboration)
 
 Two or more business participants organized to perform behavior together.
 
 Which parties form the working partnership? Compare [`BusinessInteraction`](#businessinteraction). See N221, p. 6.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessCollaboration.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessCollaboration#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -656,11 +724,15 @@ spec:
     agreement: joint-dispatch
 ```
 
-### [BusinessInterface](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessInterface.yaml)
+### [BusinessInterface](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessInterface)
 
 A channel or contact point through which consumers reach a business service.
 
 Where or how does the customer access the service? Compare [`BusinessService`](#businessservice). See N221, p. 6.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessInterface.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessInterface#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -694,11 +766,15 @@ spec:
     - nl
 ```
 
-### [BusinessProcess](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessProcess.yaml)
+### [BusinessProcess](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessProcess)
 
 An ordered set of business activities organized around producing a particular business result.
 
 What happens in sequence to produce the result? Compare [`BusinessFunction`](#businessfunction). See N221, p. 6.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessProcess.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessProcess#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -731,11 +807,15 @@ spec:
     targetHours: 8
 ```
 
-### [BusinessFunction](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessFunction.yaml)
+### [BusinessFunction](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessFunction)
 
 Business activities grouped by a shared criterion such as skills, resources or organizational responsibility.
 
 Which work belongs together because it uses the same expertise? Compare [`BusinessProcess`](#businessprocess). See N221, p. 6.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessFunction.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessFunction#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -767,11 +847,15 @@ spec:
     planningHorizonDays: 7
 ```
 
-### [BusinessInteraction](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessInteraction.yaml)
+### [BusinessInteraction](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessInteraction)
 
 Business behavior carried out jointly by multiple actors, roles or collaborations.
 
 What do the business participants do together? Compare [`BusinessCollaboration`](#businesscollaboration). See N221, p. 7.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessInteraction.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessInteraction#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -805,11 +889,15 @@ spec:
     result: confirmed-slot
 ```
 
-### [BusinessEvent](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessEvent.yaml)
+### [BusinessEvent](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessEvent)
 
 A change in a business situation that matters to the organization.
 
 What business fact just became true? Compare [`BusinessProcess`](#businessprocess). See N221, p. 7.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessEvent.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessEvent#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -840,11 +928,15 @@ spec:
     eventCode: ORDER_RECEIVED
 ```
 
-### [BusinessService](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessService.yaml)
+### [BusinessService](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessService)
 
 Defined business behavior made available by an actor, role or collaboration to its environment.
 
 What business behavior can a consumer request or receive? Compare [`BusinessInterface`](#businessinterface). See N221, p. 7.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessService.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessService#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -877,11 +969,15 @@ spec:
     serviceWindow: weekdays
 ```
 
-### [BusinessObject](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessObject.yaml)
+### [BusinessObject](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessObject)
 
 A concept in the business domain that participants reason about or act upon.
 
 Which business concept does the work concern? Compare [`DataObject`](#dataobject). See N221, p. 7.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/BusinessObject.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessObject#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -913,11 +1009,15 @@ spec:
     classification: confidential
 ```
 
-### [Contract](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/Contract.yaml)
+### [Contract](https://github.com/Endeavoury/ArchiYAML/wiki/Contract)
 
 An agreement defining provider and consumer obligations, rights and terms of interaction for an offering.
 
 What terms govern the offering? Compare [`Product`](#product). See N221, p. 7.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/Contract.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Contract#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -949,11 +1049,15 @@ spec:
     noticeDays: 30
 ```
 
-### [Representation](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/Representation.yaml)
+### [Representation](https://github.com/Endeavoury/ArchiYAML/wiki/Representation)
 
 A form in which information about a business object can be perceived by a person.
 
 How is the business information presented to someone? Compare [`BusinessObject`](#businessobject). See N221, p. 7.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/Representation.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Representation#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -985,11 +1089,15 @@ spec:
     paperSize: A5
 ```
 
-### [Product](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/Product.yaml)
+### [Product](https://github.com/Endeavoury/ArchiYAML/wiki/Product)
 
 A bundle of services or other business items offered together to a customer under agreed terms.
 
 What does the customer obtain as one offering? Compare [`BusinessService`](#businessservice). See N221, p. 7.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/business/Product.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Product#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1023,11 +1131,15 @@ spec:
 
 ## application in `elements`
 
-### [ApplicationComponent](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/ApplicationComponent.yaml)
+### [ApplicationComponent](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationComponent)
 
 A replaceable software module that packages application functionality along implementation boundaries.
 
 Which software unit implements this behavior? Compare [`ApplicationFunction`](#applicationfunction). See N221, p. 8.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/ApplicationComponent.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationComponent#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1059,11 +1171,15 @@ spec:
     repository: https://example.org/orders/backend
 ```
 
-### [ApplicationCollaboration](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/ApplicationCollaboration.yaml)
+### [ApplicationCollaboration](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationCollaboration)
 
 A combination of application participants that cooperate to carry out shared application behavior.
 
 Which application components work as a unit? Compare [`ApplicationInteraction`](#applicationinteraction). See N221, p. 8.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/ApplicationCollaboration.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationCollaboration#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1097,11 +1213,15 @@ spec:
     - dispatch
 ```
 
-### [ApplicationInterface](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/ApplicationInterface.yaml)
+### [ApplicationInterface](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationInterface)
 
 A point where users, other applications or nodes can access application services.
 
 Through which API, screen or endpoint is functionality reached? Compare [`ApplicationService`](#applicationservice). See N221, p. 8.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/ApplicationInterface.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationInterface#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1134,11 +1254,15 @@ spec:
     path: /v1/shipments
 ```
 
-### [ApplicationFunction](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/ApplicationFunction.yaml)
+### [ApplicationFunction](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationFunction)
 
 Automated behavior performed by an application component to carry out a responsibility.
 
 What does the component do internally? Compare [`ApplicationService`](#applicationservice). See N221, p. 8.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/ApplicationFunction.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationFunction#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1172,11 +1296,15 @@ spec:
     output: estimated-arrival
 ```
 
-### [ApplicationProcess](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/ApplicationProcess.yaml)
+### [ApplicationProcess](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationProcess)
 
 A sequence of application activities that produces a particular result.
 
 Which automated steps produce the result and in what order? Compare [`ApplicationFunction`](#applicationfunction). See N221, p. 8.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/ApplicationProcess.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationProcess#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1207,11 +1335,15 @@ spec:
     retryLimit: 3
 ```
 
-### [ApplicationInteraction](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/ApplicationInteraction.yaml)
+### [ApplicationInteraction](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationInteraction)
 
 A unit of behavior that two or more application components perform together.
 
 What exchange or operation do the components perform jointly? Compare [`ApplicationCollaboration`](#applicationcollaboration). See N221, p. 8.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/ApplicationInteraction.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationInteraction#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1245,11 +1377,15 @@ spec:
     transport: AMQP
 ```
 
-### [ApplicationEvent](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/ApplicationEvent.yaml)
+### [ApplicationEvent](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationEvent)
 
 A transition in application state that can be observed or acted upon.
 
 What changed in the application? Compare [`BusinessEvent`](#businessevent). See N221, p. 8.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/ApplicationEvent.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationEvent#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1280,11 +1416,15 @@ spec:
     schemaVersion: 1
 ```
 
-### [ApplicationService](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/ApplicationService.yaml)
+### [ApplicationService](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationService)
 
 Defined application behavior made available to consumers independently of the component that implements it or the interface used to reach it.
 
 What functionality can a user or another system consume? Compare [`ApplicationInterface`](#applicationinterface). See N221, p. 8.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/ApplicationService.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationService#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1317,11 +1457,15 @@ spec:
     supportWindow: 24x7
 ```
 
-### [DataObject](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/DataObject.yaml)
+### [DataObject](https://github.com/Endeavoury/ArchiYAML/wiki/DataObject)
 
 Information arranged in a form that software can process automatically.
 
 Which logical data structure does the software process? Compare [`Artifact`](#artifact). See N221, p. 8.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/DataObject.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/DataObject#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1355,11 +1499,15 @@ spec:
 
 ## technology in `elements`
 
-### [Node](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/Node.yaml)
+### [Node](https://github.com/Endeavoury/ArchiYAML/wiki/Node)
 
 A computational or physical resource that hosts, manipulates or interacts with other resources in the technology environment.
 
 What resource hosts or handles the deployed workload? Compare [`Device`](#device). See N221, p. 9.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/Node.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Node#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1391,11 +1539,15 @@ spec:
     memoryGiB: 32
 ```
 
-### [Device](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/Device.yaml)
+### [Device](https://github.com/Endeavoury/ArchiYAML/wiki/Device)
 
 Physical computing equipment capable of storing or running deployed software and artifacts.
 
 Which tangible IT hardware is involved? Compare [`Equipment`](#equipment). See N221, p. 9.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/Device.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Device#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1427,11 +1579,15 @@ spec:
     connectivity: Wi-Fi
 ```
 
-### [SystemSoftware](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/SystemSoftware.yaml)
+### [SystemSoftware](https://github.com/Endeavoury/ArchiYAML/wiki/SystemSoftware)
 
 Software that supplies an environment for executing other software or storing and using data.
 
 What software provides the operating or execution environment? Compare [`ApplicationComponent`](#applicationcomponent). See N221, p. 9.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/SystemSoftware.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/SystemSoftware#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1463,11 +1619,15 @@ spec:
     updateChannel: stable
 ```
 
-### [TechnologyCollaboration](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/TechnologyCollaboration.yaml)
+### [TechnologyCollaboration](https://github.com/Endeavoury/ArchiYAML/wiki/TechnologyCollaboration)
 
 A combination of infrastructure participants organized to perform technology behavior together.
 
 Which infrastructure resources cooperate as a unit? Compare [`TechnologyInteraction`](#technologyinteraction). See N221, p. 9.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/TechnologyCollaboration.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/TechnologyCollaboration#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1499,11 +1659,15 @@ spec:
     quorum: 2
 ```
 
-### [TechnologyInterface](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/TechnologyInterface.yaml)
+### [TechnologyInterface](https://github.com/Endeavoury/ArchiYAML/wiki/TechnologyInterface)
 
 An access point through which a consumer reaches an infrastructure service.
 
 Where does the consumer connect to the infrastructure service? Compare [`TechnologyService`](#technologyservice). See N221, p. 9.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/TechnologyInterface.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/TechnologyInterface#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1535,11 +1699,15 @@ spec:
     port: 443
 ```
 
-### [Path](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/Path.yaml)
+### [Path](https://github.com/Endeavoury/ArchiYAML/wiki/Path)
 
 A connection through which technology participants can exchange data, energy or physical material.
 
 Which participants are connected for exchange? Compare [`CommunicationNetwork`](#communicationnetwork). See N221, p. 9.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/Path.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Path#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1571,11 +1739,15 @@ spec:
     redundant: true
 ```
 
-### [CommunicationNetwork](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/CommunicationNetwork.yaml)
+### [CommunicationNetwork](https://github.com/Endeavoury/ArchiYAML/wiki/CommunicationNetwork)
 
 The infrastructure and behavior connecting devices or system software to carry and route data.
 
 What network transports the data? Compare [`Path`](#path). See N221, p. 9.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/CommunicationNetwork.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/CommunicationNetwork#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1607,11 +1779,15 @@ spec:
     medium: ethernet
 ```
 
-### [TechnologyFunction](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/TechnologyFunction.yaml)
+### [TechnologyFunction](https://github.com/Endeavoury/ArchiYAML/wiki/TechnologyFunction)
 
 A related set of infrastructure operations performed by a technology resource.
 
 What operational responsibility does the infrastructure perform? Compare [`TechnologyService`](#technologyservice). See N221, p. 10.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/TechnologyFunction.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/TechnologyFunction#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1643,11 +1819,15 @@ spec:
     logDrops: true
 ```
 
-### [TechnologyProcess](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/TechnologyProcess.yaml)
+### [TechnologyProcess](https://github.com/Endeavoury/ArchiYAML/wiki/TechnologyProcess)
 
 An ordered set of infrastructure activities that produces a defined operational result.
 
 Which infrastructure steps lead to the operational result? Compare [`TechnologyFunction`](#technologyfunction). See N221, p. 10.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/TechnologyProcess.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/TechnologyProcess#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1679,11 +1859,15 @@ spec:
     drillFrequency: quarterly
 ```
 
-### [TechnologyInteraction](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/TechnologyInteraction.yaml)
+### [TechnologyInteraction](https://github.com/Endeavoury/ArchiYAML/wiki/TechnologyInteraction)
 
 An infrastructure operation performed jointly by multiple technology participants.
 
 What do the infrastructure resources do together? Compare [`TechnologyCollaboration`](#technologycollaboration). See N221, p. 10.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/TechnologyInteraction.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/TechnologyInteraction#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1717,11 +1901,15 @@ spec:
     - standby
 ```
 
-### [TechnologyEvent](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/TechnologyEvent.yaml)
+### [TechnologyEvent](https://github.com/Endeavoury/ArchiYAML/wiki/TechnologyEvent)
 
 A transition in the state of infrastructure or its operating environment.
 
 What changed in the infrastructure? Compare [`ApplicationEvent`](#applicationevent). See N221, p. 10.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/TechnologyEvent.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/TechnologyEvent#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1752,11 +1940,15 @@ spec:
     threshold: 98
 ```
 
-### [TechnologyService](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/TechnologyService.yaml)
+### [TechnologyService](https://github.com/Endeavoury/ArchiYAML/wiki/TechnologyService)
 
 Defined infrastructure behavior offered to consumers through the technology environment.
 
 What infrastructure functionality can another participant consume? Compare [`TechnologyInterface`](#technologyinterface). See N221, p. 10.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/TechnologyService.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/TechnologyService#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1788,11 +1980,15 @@ spec:
     versioning: true
 ```
 
-### [Artifact](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/Artifact.yaml)
+### [Artifact](https://github.com/Endeavoury/ArchiYAML/wiki/Artifact)
 
 A concrete data item used or produced when software is built, deployed or operated.
 
 What file, image or other implementation item is built or deployed? Compare [`DataObject`](#dataobject). See N221, p. 10.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/technology/Artifact.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Artifact#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1826,11 +2022,15 @@ spec:
 
 ## physical in `elements`
 
-### [Equipment](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/physical/Equipment.yaml)
+### [Equipment](https://github.com/Endeavoury/ArchiYAML/wiki/Equipment)
 
 A machine, tool or instrument used to handle, transform, move or store physical materials.
 
 Which machine performs the physical work? Compare [`Device`](#device). See N221, p. 11.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/physical/Equipment.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Equipment#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1862,11 +2062,15 @@ spec:
     maintenanceDays: 30
 ```
 
-### [Facility](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/physical/Facility.yaml)
+### [Facility](https://github.com/Endeavoury/ArchiYAML/wiki/Facility)
 
 A physical structure or environment in which resources or activities can be situated.
 
 What physical structure accommodates the operation? Compare [`Location`](#location). See N221, p. 11.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/physical/Facility.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Facility#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1898,11 +2102,15 @@ spec:
     loadingBays: 12
 ```
 
-### [DistributionNetwork](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/physical/DistributionNetwork.yaml)
+### [DistributionNetwork](https://github.com/Endeavoury/ArchiYAML/wiki/DistributionNetwork)
 
 Physical infrastructure used to transport material or energy between places.
 
 What carries goods or energy between sites? Compare [`CommunicationNetwork`](#communicationnetwork). See N221, p. 11.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/physical/DistributionNetwork.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/DistributionNetwork#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1936,11 +2144,15 @@ spec:
     - Rotterdam
 ```
 
-### [Material](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/physical/Material.yaml)
+### [Material](https://github.com/Endeavoury/ArchiYAML/wiki/Material)
 
 Physical matter or energy that can be handled, transferred or transformed.
 
 What substance or energy is handled? Compare [`Equipment`](#equipment). See N221, p. 11.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/physical/Material.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Material#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -1973,11 +2185,15 @@ spec:
 
 ## implementation_migration in `elements`
 
-### [WorkPackage](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/implementation_migration/WorkPackage.yaml)
+### [WorkPackage](https://github.com/Endeavoury/ArchiYAML/wiki/WorkPackage)
 
 A defined set of implementation activities with a specified result, timeframe and resource limits.
 
 What work is budgeted and scheduled to deliver the change? Compare [`Deliverable`](#deliverable). See N221, p. 12.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/implementation_migration/WorkPackage.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/WorkPackage#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -2010,11 +2226,15 @@ spec:
     budgetEUR: 45000
 ```
 
-### [Deliverable](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/implementation_migration/Deliverable.yaml)
+### [Deliverable](https://github.com/Endeavoury/ArchiYAML/wiki/Deliverable)
 
 A precisely identified output that a work package must produce.
 
 What output can be handed over or accepted? Compare [`WorkPackage`](#workpackage). See N221, p. 12.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/implementation_migration/Deliverable.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Deliverable#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -2045,11 +2265,15 @@ spec:
     revision: '1.0'
 ```
 
-### [ImplementationEvent](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/implementation_migration/ImplementationEvent.yaml)
+### [ImplementationEvent](https://github.com/Endeavoury/ArchiYAML/wiki/ImplementationEvent)
 
 A change of state that matters to an implementation or migration effort.
 
 What milestone or transition has occurred in the change program? Compare [`Plateau`](#plateau). See N221, p. 12.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/implementation_migration/ImplementationEvent.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/ImplementationEvent#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -2080,11 +2304,15 @@ spec:
     plannedDate: '2026-05-31'
 ```
 
-### [Plateau](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/implementation_migration/Plateau.yaml)
+### [Plateau](https://github.com/Endeavoury/ArchiYAML/wiki/Plateau)
 
 An architecture configuration that remains relatively stable for a period of time.
 
 Which architecture state holds during this period? Compare [`Gap`](#gap). See N221, p. 12.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/implementation_migration/Plateau.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Plateau#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -2116,11 +2344,15 @@ spec:
     scope: depot-operations
 ```
 
-### [Gap](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/implementation_migration/Gap.yaml)
+### [Gap](https://github.com/Endeavoury/ArchiYAML/wiki/Gap)
 
 A stated difference between two relatively stable architecture states.
 
 What differs between the baseline and target states? Compare [`Requirement`](#requirement). See N221, p. 12.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/implementation_migration/Gap.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Gap#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -2154,11 +2386,15 @@ spec:
 
 ## composite in `elements`
 
-### [Grouping](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/composite/Grouping.yaml)
+### [Grouping](https://github.com/Endeavoury/ArchiYAML/wiki/Grouping)
 
 A collection of concepts that share a chosen characteristic and are treated together.
 
 What concepts belong together for this analysis? Compare [`BusinessCollaboration`](#businesscollaboration). See N221, p. 13.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/composite/Grouping.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Grouping#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -2190,11 +2426,15 @@ spec:
     scope: dispatch
 ```
 
-### [Location](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/composite/Location.yaml)
+### [Location](https://github.com/Endeavoury/ArchiYAML/wiki/Location)
 
 A conceptual or physical position where structures are situated or behavior occurs.
 
 Where is the concept situated or the activity performed? Compare [`Facility`](#facility). See N221, p. 13.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/composite/Location.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Location#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -2228,11 +2468,15 @@ spec:
 
 ## connector in `elements`
 
-### [AndJunction](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/connector/AndJunction.yaml)
+### [AndJunction](https://github.com/Endeavoury/ArchiYAML/wiki/AndJunction)
 
 A connector combining or splitting relationships of one type where every participating branch applies.
 
 Must all branches participate? Compare [`OrJunction`](#orjunction). See N221, p. 2.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/connector/AndJunction.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/AndJunction#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -2263,11 +2507,15 @@ spec:
     condition: Complete inventory and payment checks
 ```
 
-### [OrJunction](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/connector/OrJunction.yaml)
+### [OrJunction](https://github.com/Endeavoury/ArchiYAML/wiki/OrJunction)
 
 A connector combining or splitting relationships of one type where at least one branch applies.
 
 Can one or several branches participate? Compare [`AndJunction`](#andjunction). See N221, p. 2.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/connector/OrJunction.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/OrJunction#example)
 
 ```yaml
 apiVersion: archyaml/v1
@@ -2300,11 +2548,15 @@ spec:
 
 ## structural in `relationships`
 
-### [Composition](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/structural/Composition.yaml)
+### [Composition](https://github.com/Endeavoury/ArchiYAML/wiki/Composition)
 
 A whole includes a constituent as an integral part of its structure. Fulfill order → Pack order.
 
 Which concept forms an integral part of this whole? Compare [`Aggregation`](#aggregation). See N221, p. 2.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/structural/Composition.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Composition#example)
 
 ```yaml
 - apiVersion: archyaml/v1
@@ -2335,11 +2587,15 @@ Which concept forms an integral part of this whole? Compare [`Aggregation`](#agg
       partResponsibility: Pack the confirmed order
 ```
 
-### [Aggregation](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/structural/Aggregation.yaml)
+### [Aggregation](https://github.com/Endeavoury/ArchiYAML/wiki/Aggregation)
 
 A collection brings together members that can retain their independent identities. Regional operations → North depot.
 
 Which members are collected together? Compare [`Composition`](#composition). See N221, p. 2.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/structural/Aggregation.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Aggregation#example)
 
 ```yaml
 - apiVersion: archyaml/v1
@@ -2371,11 +2627,15 @@ Which members are collected together? Compare [`Composition`](#composition). See
       membership: regional
 ```
 
-### [Assignment](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/structural/Assignment.yaml)
+### [Assignment](https://github.com/Endeavoury/ArchiYAML/wiki/Assignment)
 
 A participant takes on responsibility for a role, behavior, storage or execution. North depot → Dispatcher.
 
 Who performs the work or what hosts the item? Compare [`Realization`](#realization). See N221, p. 2.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/structural/Assignment.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Assignment#example)
 
 ```yaml
 - apiVersion: archyaml/v1
@@ -2407,11 +2667,15 @@ Who performs the work or what hosts the item? Compare [`Realization`](#realizati
       coverage: weekday-shift
 ```
 
-### [Realization](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/structural/Realization.yaml)
+### [Realization](https://github.com/Endeavoury/ArchiYAML/wiki/Realization)
 
 A concrete concept helps create, maintain or implement a more abstract concept. Compute arrival time → Order tracking.
 
 What concrete implementation makes this abstraction possible? Compare [`Serving`](#serving). See N221, p. 2.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/structural/Realization.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Realization#example)
 
 ```yaml
 - apiVersion: archyaml/v1
@@ -2445,11 +2709,15 @@ What concrete implementation makes this abstraction possible? Compare [`Serving`
 
 ## dependency in `relationships`
 
-### [Serving](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/dependency/Serving.yaml)
+### [Serving](https://github.com/Endeavoury/ArchiYAML/wiki/Serving)
 
 A provider makes its functionality available for use by a consumer. Order tracking → Fulfill order.
 
 Which provider supports this consumer? Compare [`Realization`](#realization). See N221, p. 2.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/dependency/Serving.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Serving#example)
 
 ```yaml
 - apiVersion: archyaml/v1
@@ -2481,11 +2749,15 @@ Which provider supports this consumer? Compare [`Realization`](#realization). Se
       fallback: manual-tracking
 ```
 
-### [Access](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/dependency/Access.yaml)
+### [Access](https://github.com/Endeavoury/ArchiYAML/wiki/Access)
 
 An active participant or behavior observes or changes passive information or material. Fulfill order → Sales order. `accessMode` — How the source uses the target (`read`, `write`, `readWrite`, `unspecified`).
 
 What does the participant read or write? Compare [`Flow`](#flow). See N221, p. 2.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/dependency/Access.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Access#example)
 
 ```yaml
 - apiVersion: archyaml/v1
@@ -2518,11 +2790,15 @@ What does the participant read or write? Compare [`Flow`](#flow). See N221, p. 2
       purpose: update-fulfillment-status
 ```
 
-### [Influence](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/dependency/Influence.yaml)
+### [Influence](https://github.com/Endeavoury/ArchiYAML/wiki/Influence)
 
 A factor affects how a motivation element is achieved or implemented. Rising delivery costs → Faster delivery. `strength` — Qualitative effect on the target (`--`, `-`, `0`, `+`, `++`).
 
 What affects the attainment of the target? Compare [`Triggering`](#triggering). See N221, p. 2.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/dependency/Influence.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Influence#example)
 
 ```yaml
 - apiVersion: archyaml/v1
@@ -2554,11 +2830,15 @@ What affects the attainment of the target? Compare [`Triggering`](#triggering). 
       rationale: Delays increase the cost of each delivery
 ```
 
-### [Association](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/dependency/Association.yaml)
+### [Association](https://github.com/Endeavoury/ArchiYAML/wiki/Association)
 
 A connection whose meaning is unspecified or is outside the more specific relationship kinds. Dispatcher → Sales order. `directed` — True for source to target direction (default undirected).
 
 Is there a relevant link without a more precise relationship type? Compare [`Serving`](#serving). See N221, p. 2.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/dependency/Association.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Association#example)
 
 ```yaml
 - apiVersion: archyaml/v1
@@ -2593,11 +2873,15 @@ Is there a relevant link without a more precise relationship type? Compare [`Ser
 
 ## dynamic in `relationships`
 
-### [Triggering](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/dynamic/Triggering.yaml)
+### [Triggering](https://github.com/Endeavoury/ArchiYAML/wiki/Triggering)
 
 One occurrence or behavior precedes or causes another in time. Order received → Fulfill order.
 
 What starts or precedes the next behavior? Compare [`Flow`](#flow). See N221, p. 2.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/dynamic/Triggering.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Triggering#example)
 
 ```yaml
 - apiVersion: archyaml/v1
@@ -2628,11 +2912,15 @@ What starts or precedes the next behavior? Compare [`Flow`](#flow). See N221, p.
       condition: Payment confirmed
 ```
 
-### [Flow](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/dynamic/Flow.yaml)
+### [Flow](https://github.com/Endeavoury/ArchiYAML/wiki/Flow)
 
 Something passes from a sender to a receiver, such as a package, message or payment. Pack order → Ship order. `label` — Item transferred along the flow.
 
 What is transferred and between whom? Compare [`Triggering`](#triggering). See N221, p. 2.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/dynamic/Flow.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Flow#example)
 
 ```yaml
 - apiVersion: archyaml/v1
@@ -2668,11 +2956,15 @@ What is transferred and between whom? Compare [`Triggering`](#triggering). See N
 
 ## other in `relationships`
 
-### [Specialization](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/other/Specialization.yaml)
+### [Specialization](https://github.com/Endeavoury/ArchiYAML/wiki/Specialization)
 
 A specific concept is a particular kind of a more general concept. Senior dispatcher → Dispatcher.
 
 Which concept is the more specific case? Compare [`Composition`](#composition). See N221, p. 2.
+
+#### Example
+
+[YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/other/Specialization.yaml) · [Worked example](https://github.com/Endeavoury/ArchiYAML/wiki/Specialization#example)
 
 ```yaml
 - apiVersion: archyaml/v1

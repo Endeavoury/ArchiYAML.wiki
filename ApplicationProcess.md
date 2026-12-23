@@ -1,0 +1,65 @@
+# Application Process
+
+[All kinds](https://github.com/Endeavoury/ArchiYAML/wiki/ArchiMate-examples) · [YAML template](https://github.com/Endeavoury/ArchiYAML/blob/master/src/contract/templates/application/ApplicationProcess.yaml) · [Resource fields](https://github.com/Endeavoury/ArchiYAML/wiki/YAML-resources)
+
+**ApplicationProcess** · ArchiMate 3.2 element · `application`
+
+A sequence of application activities that produces a particular result.
+
+## When to use it
+
+Which automated steps produce the result and in what order?
+
+**Related kind** · [ApplicationFunction](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationFunction) — Automated behavior performed by an application component to carry out a responsibility.
+
+## Example
+
+Every 15 minutes, the application synchronizes shipments. The process coordinates the steps and allows up to three retries.
+
+Save this resource as `application-process.yaml` in the directory named by `spec.elements`. Add `application-process.yaml` to a view’s `nodes` and use `application-process` as the ID in relationships.
+
+```yaml
+apiVersion: archyaml/v1
+kind: ApplicationProcess
+metadata:
+  name: application-process
+  title: Synchronize shipments
+  description: A sequence of application activities that produces a particular result.
+  labels:
+    domain: logistics
+    portfolio: delivery
+  annotations:
+    example.org/review-cycle: quarterly
+    archyaml.io/kind-ref: archyaml://catalog/archimate/3.2/ApplicationProcess
+  tags:
+  - orders
+  - application
+  links:
+  - title: Architecture handbook
+    url: https://example.org/docs/fulfillment
+spec:
+  group: application
+  owner: order-platform
+  system: order-fulfillment
+  lifecycle: production
+  properties:
+    schedule: '*/15 * * * *'
+    retryLimit: 3
+```
+
+## Adapt the template
+
+Choose a unique `metadata.name` and a descriptive `metadata.title`. Replace the sample owner, labels, links and `spec.properties` with project data or remove the optional fields.
+
+```sh
+archyaml describe ApplicationProcess
+archyaml template ApplicationProcess --output application-process.yaml
+```
+
+Run the commands in a scratch directory with the [CLI installed](https://github.com/Endeavoury/ArchiYAML/wiki/Installation#install-the-cli). The template command creates a new file and refuses to overwrite an existing one.
+
+[Vocabulary source](https://github.com/Endeavoury/ArchiYAML/wiki/Sources#kind-definitions-and-provenance) · The Open Group, N221, p. 8.
+
+---
+
+[View source Markdown](https://github.com/Endeavoury/ArchiYAML/blob/master/docs/kinds/ApplicationProcess/README.md) · [Wiki home](https://github.com/Endeavoury/ArchiYAML/wiki/Home)

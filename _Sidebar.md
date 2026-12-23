@@ -18,8 +18,12 @@
 - [ArchiMate coverage](https://github.com/Endeavoury/ArchiYAML/wiki/ArchiMate-coverage)
 - [Sources](https://github.com/Endeavoury/ArchiYAML/wiki/Sources)
 
-**Examples**
+**Example**
 
+- [ArchiMate examples](https://github.com/Endeavoury/ArchiYAML/wiki/ArchiMate-examples)
+  - [Elements](https://github.com/Endeavoury/ArchiYAML/wiki/ArchiMate-examples#elements)
+  - [Junctions](https://github.com/Endeavoury/ArchiYAML/wiki/ArchiMate-examples#junctions)
+  - [Relationships](https://github.com/Endeavoury/ArchiYAML/wiki/ArchiMate-examples#relationships)
 - [Examples](https://github.com/Endeavoury/ArchiYAML/wiki/Examples)
 - [Google example](https://github.com/Endeavoury/ArchiYAML/wiki/Google-example)
 - [Intelligence Cycle](https://github.com/Endeavoury/ArchiYAML/wiki/Intelligence-Cycle)

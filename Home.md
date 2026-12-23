@@ -46,6 +46,12 @@ archyaml impact docs/demo/orders.yaml runtime --target reliable
 
 Run `archyaml` in your project directory for an overview. Commands use `./architecture.yaml` by default. Run [`archyaml edit`](https://github.com/Endeavoury/ArchiYAML/wiki/Getting-started#open-yaml-in-vi) to open the model in `vi`. To specify another model, use a command such as `archyaml list object example/google/google.yaml`. The [CLI editing walkthrough](https://github.com/Endeavoury/ArchiYAML/wiki/Getting-started#edit-yaml-from-the-cli) shows how to add, edit and delete objects and relationships in a copy of a project.
 
+## Example
+
+[Order tracking](https://github.com/Endeavoury/ArchiYAML/wiki/ApplicationService#example) provides a service to [Fulfill order](https://github.com/Endeavoury/ArchiYAML/wiki/BusinessProcess#example). The [Serving relationship](https://github.com/Endeavoury/ArchiYAML/wiki/Serving#example) points from the provider to the process that uses it.
+
+Browse [all 73 ArchiMate guides and YAML examples](https://github.com/Endeavoury/ArchiYAML/wiki/ArchiMate-examples) or go directly to [junctions](https://github.com/Endeavoury/ArchiYAML/wiki/ArchiMate-examples#junctions) and [relationships](https://github.com/Endeavoury/ArchiYAML/wiki/ArchiMate-examples#relationships).
+
 ## Explore both examples
 
 The [Google example](https://github.com/Endeavoury/ArchiYAML/wiki/Google-example) follows a bookstore event across Google products and a fictional booking application. The [Intelligence Cycle](https://github.com/Endeavoury/ArchiYAML/wiki/Intelligence-Cycle) follows an assessment of a storm-damaged port. Both use the same four architecture levels and 25 recommended viewpoints.
