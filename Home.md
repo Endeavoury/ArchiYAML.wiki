@@ -17,7 +17,9 @@ Each element lives in its own YAML file. Relationships use stable IDs and views 
 
 The Python library and CLI validate models and export JSON. The web viewer renders interactive diagrams. Applications can query the REST API, and AI agents can explore the same model through read-only MCP tools.
 
-## Explore 2.5
+## Explore 2.6
+
+Run [`archiyaml scan`](https://github.com/Endeavoury/ArchiYAML/wiki/CLI#scan-a-codebase) in a .NET, Java, Python, Go, Node.js, React or Angular repository to generate application, technology and combined views in `architecture/architecture.yaml`. Preview the model with `archiyaml scan --dry-run`.
 
 Start with `archiyaml wizard` or `archiyaml init --template microservices`. Try `archiyaml explore`, `archiyaml diagram --viewpoint overview` and `archiyaml score`. See [shared editing](https://github.com/Endeavoury/ArchiYAML/wiki/Workspace#individual-editors), [desktop downloads](https://github.com/Endeavoury/ArchiYAML/wiki/Installation#desktop-downloads), [VS Code](https://github.com/Endeavoury/ArchiYAML/wiki/Installation#vs-code-and-yaml-language-server) and [Git review](https://github.com/Endeavoury/ArchiYAML/wiki/Model-quality-and-exchange#git-review).
 
