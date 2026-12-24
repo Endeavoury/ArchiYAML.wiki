@@ -4,6 +4,26 @@ Historical downloads through 1.1.0 are [reissued builds](https://github.com/Ende
 
 ## Unreleased
 
+## [2.5.0](https://github.com/Endeavoury/ArchiYAML/releases/tag/v2.5.0)
+
+Shared workspaces and distribution. Collaborate with individual edit tokens, live revision updates, conflict detection and activity history. Download standalone CLI builds for Linux, macOS and Windows.
+
+## [2.4.0](https://github.com/Endeavoury/ArchiYAML/releases/tag/v2.4.0)
+
+Governance and Git. Score model quality, audit policy violations, export HTML reports, compare Git revisions, prepare pull request summaries and validate staged models.
+
+## [2.3.0](https://github.com/Endeavoury/ArchiYAML/releases/tag/v2.3.0)
+
+Editor integration. Install the VS Code extension and use the language server for completion, hover definitions, diagnostics, relationship suggestions and live diagram preview.
+
+## [2.2.0](https://github.com/Endeavoury/ArchiYAML/releases/tag/v2.2.0)
+
+Interactive diagrams. Generate Mermaid and JSON diagrams, compare exported models, switch themes, navigate the minimap, drag elements and present a view full screen.
+
+## [2.1.0](https://github.com/Endeavoury/ArchiYAML/releases/tag/v2.1.0)
+
+Project tools and architecture intelligence. Create a model from five validated templates, navigate dependencies, find cycles and bottlenecks, migrate YAML, edit multiple objects and watch validation results.
+
 ## [2.0.0](https://github.com/Endeavoury/ArchiYAML/releases/tag/v2.0.0)
 
 **The rename makes this a major release.** Scripts using the previous CLI name and YAML resources using the previous namespace will fail until updated.

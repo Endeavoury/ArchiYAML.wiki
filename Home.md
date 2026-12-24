@@ -17,7 +17,9 @@ Each element lives in its own YAML file. Relationships use stable IDs and views 
 
 The Python library and CLI validate models and export JSON. The web viewer renders interactive diagrams. Applications can query the REST API, and AI agents can explore the same model through read-only MCP tools.
 
-## Explore 2.0
+## Explore 2.5
+
+Start with `archiyaml wizard` or `archiyaml init --template microservices`. Try `archiyaml explore`, `archiyaml diagram --viewpoint overview` and `archiyaml score`. See [shared editing](https://github.com/Endeavoury/ArchiYAML/wiki/Workspace#individual-editors), [desktop downloads](https://github.com/Endeavoury/ArchiYAML/wiki/Installation#desktop-downloads), [VS Code](https://github.com/Endeavoury/ArchiYAML/wiki/Installation#vs-code-and-yaml-language-server) and [Git review](https://github.com/Endeavoury/ArchiYAML/wiki/Model-quality-and-exchange#git-review).
 
 | Goal | Start here |
 | --- | --- |
@@ -98,6 +100,14 @@ ArchiYAML is **source-available** under the [ArchiYAML Source-Available License 
 Separate products, redistribution outside the license and hosted services for third parties require **prior written permission**. [Request permission](https://github.com/Endeavoury/ArchiYAML/issues/new?title=Licensing%20request) before proceeding.
 
 ArchiMate® is a registered trademark of The Open Group. ArchiYAML is an independent project that references the ArchiMate 3.2 specification. No certification or endorsement by The Open Group is claimed. See [sources and attribution](https://github.com/Endeavoury/ArchiYAML/wiki/Sources).
+
+### Editor development
+
+Install the project CLI and Node.js 22.22.3 or later on the supported Node lines. Run `npm ci --prefix src/vscode` and `npm run package --prefix src/vscode` to build the [VS Code extension](https://github.com/Endeavoury/ArchiYAML/wiki/Installation#vs-code-and-yaml-language-server). Run `python -m pytest -q tests/test_language.py` to exercise the language server.
+
+### Standalone builds
+
+In a fresh Python 3.12 environment, install `python -m pip install . pyinstaller==6.22.3` and additionally `windows-curses` on Windows. Run `python tools/build_native.py` from the repository root to build and smoke-test the local CLI under `dist/native/`. The release workflow combines the three native builds using `tools/installers.py`. Test the manifest generation with `python -m pytest -q tests/test_release.py`.
 
 ---
 
