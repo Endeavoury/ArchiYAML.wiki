@@ -19,7 +19,7 @@ The Python library and CLI validate models and export JSON. The web viewer rende
 
 ## Explore 2.6
 
-Run [`archiyaml scan`](https://github.com/Endeavoury/ArchiYAML/wiki/CLI#scan-a-codebase) in a .NET, Java, Python, Go, Node.js, React or Angular repository to generate application, technology and combined views in `architecture/architecture.yaml`. Preview the model with `archiyaml scan --dry-run`.
+Run [`archiyaml scan`](https://github.com/Endeavoury/ArchiYAML/wiki/CLI#scan-a-codebase) in a .NET, Java, Python, Go, Node.js, React or Angular repository to generate an Application Structure viewpoint, a technology view and a combined overview in `architecture.yaml` at the scanned project root. The scanner groups API operations, UI connections, background jobs and data objects. Preview with `archiyaml scan --dry-run` or request a dependency inventory with `archiyaml scan --packages`.
 
 Start with `archiyaml wizard` or `archiyaml init --template microservices`. Try `archiyaml explore`, `archiyaml diagram --viewpoint overview` and `archiyaml score`. See [shared editing](https://github.com/Endeavoury/ArchiYAML/wiki/Workspace#individual-editors), [desktop downloads](https://github.com/Endeavoury/ArchiYAML/wiki/Installation#desktop-downloads), [VS Code](https://github.com/Endeavoury/ArchiYAML/wiki/Installation#vs-code-and-yaml-language-server) and [Git review](https://github.com/Endeavoury/ArchiYAML/wiki/Model-quality-and-exchange#git-review).
 
