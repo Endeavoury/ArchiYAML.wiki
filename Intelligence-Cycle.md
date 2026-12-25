@@ -203,7 +203,7 @@ python -m pytest -q "$demo"
 
 ## Build the public viewer
 
-With Node.js 22+ and the CLI installed, use the same renderer to generate the [preview](https://raw.githubusercontent.com/Endeavoury/ArchiYAML/master/example/intelligence/intelligence.svg) and [static website](https://github.com/Endeavoury/ArchiYAML/wiki/Viewer#github-pages).
+With [Node.js 22.22.3+, 24.15.0+ or 26+](https://github.com/Endeavoury/ArchiYAML/wiki/Compatibility#runtimes-and-delivery) and the CLI installed, use the same renderer to generate the [preview](https://raw.githubusercontent.com/Endeavoury/ArchiYAML/master/example/intelligence/intelligence.svg) and [static website](https://github.com/Endeavoury/ArchiYAML/wiki/Viewer#github-pages).
 
 ```sh
 demo="$PWD/example/intelligence"

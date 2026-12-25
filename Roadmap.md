@@ -1,17 +1,23 @@
-# ArchiYAML roadmap to 1.0.0
+# ArchiYAML roadmap
 
-The goal for 1.0.0 is to let a team author a model in YAML, trace a business dependency, review a proposed change in Git and share the result with colleagues and AI assistants.
+## Delivered in 2.x
 
-This roadmap tracks the 18 features delivered through 1.0.0. See the [changelog](https://github.com/Endeavoury/ArchiYAML/wiki/Changelog), [verification notes](https://github.com/Endeavoury/ArchiYAML/wiki/Release-verification#10-release-evidence) and [migration guide](https://github.com/Endeavoury/ArchiYAML/wiki/Migration).
+| Release | What changed |
+| --- | --- |
+| 2.6.1 | [Application Structure scans](https://github.com/Endeavoury/ArchiYAML/wiki/Project-scanner) infer UI connections, API resources, workers and data. [Scanner migration](https://github.com/Endeavoury/ArchiYAML/wiki/Migration#upgrade-the-scanner-from-260-to-261) explains the new output location. |
+| 2.6.0 | Dependency inventory for .NET, Java, Python, Go, Node.js, React and Angular projects |
+| 2.5.0 | [Shared SQLite editing](https://github.com/Endeavoury/ArchiYAML/wiki/Workspace) and [native CLI downloads](https://github.com/Endeavoury/ArchiYAML/wiki/Installation#desktop-downloads) |
+| 2.4.0 | [Governance, policy checks and Git review](https://github.com/Endeavoury/ArchiYAML/wiki/Model-quality-and-exchange) |
+| 2.3.0 | [VS Code and YAML language server](https://github.com/Endeavoury/ArchiYAML/wiki/Installation#vs-code-and-yaml-language-server) |
+| 2.2.0 | [Interactive diagrams and Mermaid export](https://github.com/Endeavoury/ArchiYAML/wiki/Viewer) |
+| 2.1.0 | [Templates, migration, bulk edits and graph analysis](https://github.com/Endeavoury/ArchiYAML/wiki/CLI#project-tools-and-architecture-intelligence) |
+| 2.0.0 | [CLI and YAML namespace rename](https://github.com/Endeavoury/ArchiYAML/wiki/Migration#rename-the-cli-and-resource-namespace) |
 
-| Release | What users can do | Required features |
-| --- | --- | --- |
-| 0.6.0 | Start a project and correct modeling errors | Project scaffolding, relationship validation, actionable diagnostics |
-| 0.7.0 | Investigate dependencies across views | Impact analysis, multi-hop MCP queries |
-| 0.8.0 | Review architecture changes and their rationale | Semantic diff, linked decision records |
-| 0.9.0 | Enforce team standards and share models | Policy as code, quality dashboard, diagram export, ArchiMate exchange |
-| 1.0.0-rc.1 | Rehearse an upgrade with existing projects and integrations | Stable schema and API contracts |
-| 1.0.0 | Install the verified release | Six additional requirements below and all release checks |
+See the [changelog](https://github.com/Endeavoury/ArchiYAML/wiki/Changelog) for individual releases, including 1.1.0 and its terminal UI. [Propose a change](#propose-a-change) to suggest future work.
+
+## Historical milestones through 1.0.0
+
+The original roadmap tracked 18 features. The [verification notes](https://github.com/Endeavoury/ArchiYAML/wiki/Release-verification#10-release-evidence) record the release checks.
 
 ## 0.6.0 — Create and validate a project
 

@@ -25,6 +25,7 @@ Start with `archiyaml wizard` or `archiyaml init --template microservices`. Try 
 
 | Goal | Start here |
 | --- | --- |
+| Scan a codebase or look up a command | [Project scanner](https://github.com/Endeavoury/ArchiYAML/wiki/Project-scanner) · [CLI command reference](https://github.com/Endeavoury/ArchiYAML/wiki/Command-reference) |
 | Edit YAML, explore dependencies and undo changes | [Terminal UI and CLI guide](https://github.com/Endeavoury/ArchiYAML/wiki/CLI) · [Local browser preview](https://github.com/Endeavoury/ArchiYAML/wiki/CLI#local-browser-preview) |
 | Generate YAML and trace business impact | [Claude Code and Codex walkthrough](https://github.com/Endeavoury/ArchiYAML/wiki/Claude-Code-and-Codex-demo) · [Cross-layer queries](https://github.com/Endeavoury/ArchiYAML/wiki/MCP#cross-layer-analysis) |
 | Review changes in Git | [Semantic diff and pull request example](https://github.com/Endeavoury/ArchiYAML/wiki/MCP#review-two-revisions) · [Decision template](https://github.com/Endeavoury/ArchiYAML/wiki/Decision-template) |
@@ -87,11 +88,13 @@ Open [Google](http://127.0.0.1:8080/?project=google.yaml#view/overview) or [US I
 
 See the [repository layout](https://github.com/Endeavoury/ArchiYAML/wiki/Contributing#repository-layout) and [development setup](https://github.com/Endeavoury/ArchiYAML/wiki/Contributing#development-setup) for the backend, frontend, YAML contract and agent skills.
 
+Run `python -m pytest -q tests/test_documentation.py` after installing the [development dependencies](https://github.com/Endeavoury/ArchiYAML/wiki/Contributing#development-setup) to check links, CLI examples and reference coverage.
+
 Use the [testing guide](https://github.com/Endeavoury/ArchiYAML/wiki/Testing) to choose a suite and the [release checklist](https://github.com/Endeavoury/ArchiYAML/wiki/Release-verification) to verify packages.
 
 ## Contribute
 
-[Get support](https://github.com/Endeavoury/ArchiYAML/wiki/Support) · [Roadmap to 1.0.0](https://github.com/Endeavoury/ArchiYAML/wiki/Roadmap) · [Contributing guide](https://github.com/Endeavoury/ArchiYAML/wiki/Contributing) · [Open a pull request](https://github.com/Endeavoury/ArchiYAML/compare)
+[Get support](https://github.com/Endeavoury/ArchiYAML/wiki/Support) · [Roadmap](https://github.com/Endeavoury/ArchiYAML/wiki/Roadmap) · [Contributing guide](https://github.com/Endeavoury/ArchiYAML/wiki/Contributing) · [Open a pull request](https://github.com/Endeavoury/ArchiYAML/compare)
 
 [Governance](https://github.com/Endeavoury/ArchiYAML/wiki/Project-governance) · [Maintainers](https://github.com/Endeavoury/ArchiYAML/wiki/Maintainers) · [Code of conduct](https://github.com/Endeavoury/ArchiYAML/wiki/Code-of-conduct) · [Acknowledgements](https://github.com/Endeavoury/ArchiYAML/wiki/Acknowledgements)
 

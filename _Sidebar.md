@@ -4,6 +4,8 @@
 - [Installation](https://github.com/Endeavoury/ArchiYAML/wiki/Installation)
 - [Getting started](https://github.com/Endeavoury/ArchiYAML/wiki/Getting-started)
 - [CLI](https://github.com/Endeavoury/ArchiYAML/wiki/CLI)
+- [Project scanner](https://github.com/Endeavoury/ArchiYAML/wiki/Project-scanner)
+- [Command reference](https://github.com/Endeavoury/ArchiYAML/wiki/Command-reference)
 - [Viewer](https://github.com/Endeavoury/ArchiYAML/wiki/Viewer)
 - [FAQ](https://github.com/Endeavoury/ArchiYAML/wiki/FAQ)
 - [Troubleshooting](https://github.com/Endeavoury/ArchiYAML/wiki/Troubleshooting)
